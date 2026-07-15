@@ -33,7 +33,14 @@ Fiz um monte de curso pra reforçar o que aprendi na prática. Ao todo, mais de 
 - Formação Figma (29h)
 - GFT - Desenvolvimento Java com IA — Bootcamp DIO (60h)
 
+## Projeto em destaque
+
+Confira meu portfólio pessoal, feito do zero com HTML, CSS e JavaScript puro:
+
+**[kelvencfelix.github.io/meu-portfolio](https://kelvencfelix.github.io/meu-portfolio/)**
+
 ## Contato
 
 - kelvem.camargo@gmail.com
 - [github.com/KelvenCFelix](https://github.com/KelvenCFelix)
+- [Portfólio](https://kelvencfelix.github.io/meu-portfolio/)
