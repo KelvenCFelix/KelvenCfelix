@@ -1,6 +1,6 @@
 # Kelven de Camargo Felix
 
-Programo há uns 2 anos. Comecei meio que na raça: um conhecido da família me chamou pra ajudar ele com uns projetos, e foi me ensinando no dia a dia. No começo era só front-end, depois fui entrando também na parte de back. Não foi CLT nem nada formal, mas foi ali que eu realmente aprendi a programar — resolvendo problema real, sem highlight de curso.
+Programo há uns 2 anos. Comecei meio que na raça: um conhecido da família me chamou pra ajudar ele com uns projetos, e foi me ensinando no dia a dia. No começo era só front-end, depois fui entrando também na parte de back. Não foi CLT nem nada formal, mas foi ali que eu realmente aprendi a programar resolvendo problema real, sem highlight de curso.
 
 Ainda tô descobrindo qual parte do desenvolvimento eu curto mais. Enquanto isso, fui empilhando bastante conhecimento técnico por conta própria: Java, Angular, JavaScript, TypeScript, Oracle Database, e umas pinceladas em Figma e WordPress também.
 
